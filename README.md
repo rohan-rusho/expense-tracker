@@ -2,6 +2,8 @@
 
 Know where every dollar goes — log spending in seconds, see totals by category and by month.
 
+Try it live: https://rohan-rusho.github.io/expense-tracker/
+
 ## Features
 
 - **Add expense** — name, amount, category (8 categories), and date. Invalid input is rejected with a clear message.
